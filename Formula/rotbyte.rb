@@ -1,8 +1,8 @@
 class Rotbyte < Formula
   desc "Guard your files against silent data corruption (bit rot)"
   homepage "https://github.com/TheBluWiz/RotByte"
-  url "https://github.com/TheBluWiz/RotByte/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "7cbaec1b8d63e0e1d36d9248906bcc1fa86786c48d3d391aa3ae3ebf3b584487"
+  url "https://github.com/TheBluWiz/RotByte/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "dbc02ed244cd180f059e06e8087c164f41085c4e293dc15bd3ed0acf199082c2"
   license "MIT"
 
   depends_on "python@3.14"
